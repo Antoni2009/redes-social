@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SocialTube</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOPO -->
+    <header class="topbar">
+
+        <div class="logo">
+            <span>▶</span> SocialTube
+        </div>
+
+        <div class="search">
+            🔍
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Pesquisar..."
+            >
+        </div>
+
+        <div class="top-buttons">
+            <button id="darkMode">🌙</button>
+            <button>🔔</button>
+
+            <div class="avatar">
+                EU
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- MENU -->
+    <aside class="sidebar">
+
+        <a class="active" href="#">
+            🏠
+            <span>Início</span>
+        </a>
+
+        <a href="#">
+            🔥
+            <span>Em alta</span>
+        </a>
+
+        <a href="#">
+            ▶️
+            <span>YouTube</span>
+        </a>
+
+        <a href="#">
+            👥
+            <span>Comunidade</span>
+        </a>
+
+        <a href="#">
+            💬
+            <span>Mensagens</span>
+        </a>
+
+        <a href="#">
+            ❤️
+            <span>Favoritos</span>
+        </a>
+
+        <a href="#">
+            ⚙️
+            <span>Configurações</span>
+        </a>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+    <main class="main">
+
+        <!-- CRIAR POST -->
+        <section class="create-post">
+
+            <div class="create-top">
+
+                <div class="avatar">
+                    EU
+                </div>
+
+                <textarea
+                    id="postText"
+                    placeholder="O que você quer compartilhar?"
+                ></textarea>
+
+            </div>
+
+            <div class="youtube-input">
+
+                <span>▶️</span>
+
+                <input
+                    id="youtubeLink"
+                    type="text"
+                    placeholder="Cole aqui o link de um vídeo do YouTube"
+                >
+
+            </div>
+
+            <div class="create-bottom">
+
+                <div class="post-types">
+                    <button>📷 Foto</button>
+                    <button>🎥 Vídeo</button>
+                    <button>😊 Emoção</button>
+                </div>
+
+                <button
+                    id="publishButton"
+                    class="publish"
+                >
+                    Publicar
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEED -->
+        <section id="feed">
+
+
+            <!-- POST 1 -->
+            <article class="post">
+
+                <div class="post-header">
+
+                    <div class="user">
+
+                        <div class="avatar red">
+                            JP
+                        </div>
+
+                        <div>
+                            <strong>João Pedro</strong>
+                            <small>
+                                @joaopedro · 20 min
+                            </small>
+                        </div>
+
+                    </div>
+
+                    <button class="more">
+                        ⋮
+                    </button>
+
+                </div>
+
+
+                <p class="post-text">
+                    Olha esse vídeo! Achei muito bom 😂🔥
+                </p>
+
+
+                <!-- YOUTUBE -->
+                <div class="youtube-container">
+
+                    <iframe
+                        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                        title="YouTube video"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+
+                <div class="stats">
+
+                    <span class="likes">
+                        ❤️ <span class="like-number">32</span>
+                    </span>
+
+                    <span>
+                        8 comentários
+                    </span>
+
+                </div>
+
+
+                <div class="actions">
+
+                    <button class="like-button">
+                        ♡ Curtir
+                    </button>
+
+                    <button>
+                        💬 Comentar
+                    </button>
+
+                    <button>
+                        ↗ Compartilhar
+                    </button>
+
+                </div>
+
+
+                <div class="comment-area">
+
+                    <input
+                        type="text"
+                        placeholder="Escreva um comentário..."
+                    >
+
+                    <button class="comment-send">
+                        Enviar
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- POST 2 -->
+            <article class="post">
+
+                <div class="post-header">
+
+                    <div class="user">
+
+                        <div class="avatar purple">
+                            MA
+                        </div>
+
+                        <div>
+
+                            <strong>Maria Alves</strong>
+
+                            <small>
+                                @mariaalves · 1h
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <button class="follow">
+                        + Seguir
+                    </button>
+
+                </div>
+
+
+                <p class="post-text">
+                    Qual música vocês estão ouvindo hoje? 🎵
+                </p>
+
+
+                <div class="youtube-container">
+
+                    <iframe
+                        src="https://www.youtube.com/embed/3JZ_D3ELwOQ"
+                        title="YouTube video"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+
+                <div class="stats">
+
+                    <span class="likes">
+                        ❤️ <span class="like-number">51</span>
+                    </span>
+
+                    <span>
+                        15 comentários
+                    </span>
+
+                </div>
+
+
+                <div class="actions">
+
+                    <button class="like-button">
+                        ♡ Curtir
+                    </button>
+
+                    <button>
+                        💬 Comentar
+                    </button>
+
+                    <button>
+                        ↗ Compartilhar
+                    </button>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- DIREITA -->
+    <aside class="rightbar">
+
+        <div class="card">
+
+            <h3>
+                🔥 Em alta
+            </h3>
+
+            <div class="trend">
+                <strong>#Tecnologia</strong>
+                <small>24 mil posts</small>
+            </div>
+
+            <div class="trend">
+                <strong>#YouTube</strong>
+                <small>18 mil posts</small>
+            </div>
+
+            <div class="trend">
+                <strong>#Música</strong>
+                <small>12 mil posts</small>
+            </div>
+
+            <div class="trend">
+                <strong>#Games</strong>
+                <small>9 mil posts</small>
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                👥 Pessoas para seguir
+            </h3>
+
+            <div class="person">
+
+                <div class="avatar green">
+                    RC
+                </div>
+
+                <div>
+                    <strong>Rafael Costa</strong>
+                    <small>@rafaelcosta</small>
+                </div>
+
+                <button class="follow">
+                    +
+                </button>
+
+            </div>
+
+
+            <div class="person">
+
+                <div class="avatar orange">
+                    LS
+                </div>
+
+                <div>
+                    <strong>Lucas Silva</strong>
+                    <small>@lucassilva</small>
+                </div>
+
+                <button class="follow">
+                    +
+                </button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+<script>
+
+    // ==========================
+    // CURTIR
+    // ==========================
+
+    document.addEventListener("click", function(event) {
+
+        if (
+            event.target.classList.contains("like-button")
+        ) {
+
+            const button = event.target;
+
+            const post =
+                button.closest(".post");
+
+            const number =
+                post.querySelector(".like-number");
+
+            let likes =
+                parseInt(number.textContent);
+
+            if (
+                button.classList.contains("liked")
+            ) {
+
+                likes--;
+
+                button.classList.remove("liked");
+
+                button.innerHTML =
+                    "♡ Curtir";
+
+            } else {
+
+                likes++;
+
+                button.classList.add("liked");
+
+                button.innerHTML =
+                    "❤️ Curtido";
+            }
+
+            number.textContent = likes;
+        }
+
+    });
+
+
+    // ==========================
+    // SEGUIR
+    // ==========================
+
+    document.addEventListener("click", function(event) {
+
+        if (
+            event.target.classList.contains("follow")
+        ) {
+
+            const button = event.target;
+
+            if (
+                button.classList.contains("following")
+            ) {
+
+                button.classList.remove("following");
+
+                button.textContent =
+                    "+ Seguir";
+
+            } else {
+
+                button.classList.add("following");
+
+                button.textContent =
+                    "✓ Seguindo";
+            }
+
+        }
+
+    });
+
+
+    // ==========================
+    // PUBLICAR
+    // ==========================
+
+    const publish =
+        document.getElementById("publishButton");
+
+    publish.addEventListener("click", function() {
+
+        const text =
+            document.getElementById("postText").value.trim();
+
+        const link =
+            document.getElementById("youtubeLink").value.trim();
+
+
+        if (!text && !link) {
+
+            alert(
+                "Digite uma mensagem ou coloque um link do YouTube."
+            );
+
+            return;
+        }
+
+
+        let videoID =
+            getYoutubeID(link);
+
+
+        let videoHTML = "";
+
+
+        if (videoID) {
+
+            videoHTML = `
+                <div class="youtube-container">
+
+                    <iframe
+                        src="https://www.youtube.com/embed/${videoID}"
+                        title="Vídeo do YouTube"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+            `;
+
+        } else if (link) {
+
+            alert(
+                "Coloque um link válido do YouTube."
+            );
+
+            return;
+        }
+
+
+        const post =
+            document.createElement("article");
+
+        post.className = "post";
+
+
+        post.innerHTML = `
+
+            <div class="post-header">
+
+                <div class="user">
+
+                    <div class="avatar">
+                        EU
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Meu Perfil
+                        </strong>
+
+                        <small>
+                            @meuperfil · agora
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <button class="more">
+                    ⋮
+                </button>
+
+            </div>
+
+
+            <p class="post-text">
+                ${escapeHTML(text)}
+            </p>
+
+
+            ${videoHTML}
+
+
+            <div class="stats">
+
+                <span class="likes">
+                    ❤️ <span class="like-number">0</span>
+                </span>
+
+                <span>
+                    0 comentários
+                </span>
+
+            </div>
+
+
+            <div class="actions">
+
+                <button class="like-button">
+                    ♡ Curtir
+                </button>
+
+                <button>
+                    💬 Comentar
+                </button>
+
+                <button>
+                    ↗ Compartilhar
+                </button>
+
+            </div>
+
+
+            <div class="comment-area">
+
+                <input
+                    type="text"
+                    placeholder="Escreva um comentário..."
+                >
+
+                <button class="comment-send">
+                    Enviar
+                </button>
+
+            </div>
+        `;
+
+
+        const feed =
+            document.getElementById("feed");
+
+        feed.prepend(post);
+
+
+        document.getElementById("postText").value = "";
+
+        document.getElementById("youtubeLink").value = "";
+
+    });
+
+
+    // ==========================
+    // PEGAR ID DO YOUTUBE
+    // ==========================
+
+    function getYoutubeID(url) {
+
+        if (!url) {
+            return null;
+        }
+
+        const patterns = [
+
+            /youtube\.com\/watch\?v=([^&]+)/,
+
+            /youtu\.be\/([^?]+)/,
+
+            /youtube\.com\/embed\/([^?]+)/,
+
+            /youtube\.com\/shorts\/([^?]+)/
+
+        ];
+
+
+        for (
+            const pattern of patterns
+        ) {
+
+            const match =
+                url.match(pattern);
+
+            if (match) {
+                return match[1];
+            }
+
+        }
+
+        return null;
+    }
+
+
+    // ==========================
+    // SEGURANÇA
+    // ==========================
+
+    function escapeHTML(text) {
+
+        const div =
+            document.createElement("div");
+
+        div.textContent = text;
+
+        return div.innerHTML;
+    }
+
+
+    // ==========================
+    // COMENTÁRIOS
+    // ==========================
+
+    document.addEventListener("click", function(event) {
+
+        if (
+            event.target.classList.contains("comment-send")
+        ) {
+
+            const area =
+                event.target.closest(".comment-area");
+
+            const input =
+                area.querySelector("input");
+
+            const text =
+                input.value.trim();
+
+
+            if (!text) {
+                return;
+            }
+
+
+            const comment =
+                document.createElement("div");
+
+            comment.className =
+                "new-comment";
+
+            comment.innerHTML = `
+
+                <div class="avatar small">
+                    EU
+                </div>
+
+                <div>
+
+                    <strong>
+                        Você
+                    </strong>
+
+                    <p>
+                        ${escapeHTML(text)}
+                    </p>
+
+                </div>
+
+            `;
+
+
+            area.before(comment);
+
+            input.value = "";
+        }
+
+    });
+
+
+    // ==========================
+    // PESQUISA
+    // ==========================
+
+    const search =
+        document.getElementById("searchInput");
+
+
+    search.addEventListener("input", function() {
+
+        const value =
+            search.value.toLowerCase();
+
+        const posts =
+            document.querySelectorAll(".post");
+
+
+        posts.forEach(function(post) {
+
+            const content =
+                post.textContent.toLowerCase();
+
+            if (
+                content.includes(value)
+            ) {
+
+                post.style.display =
+                    "block";
+
+            } else {
+
+                post.style.display =
+                    "none";
+            }
+
+        });
+
+    });
+
+
+    // ==========================
+    // MODO ESCURO
+    // ==========================
+
+    const dark =
+        document.getElementById("darkMode");
+
+
+    dark.addEventListener("click", function() {
+
+        document.body.classList.toggle("dark");
+
+        if (
+            document.body.classList.contains("dark")
+        ) {
+
+            dark.textContent = "☀️";
+
+            localStorage.setItem(
+                "theme",
+                "dark"
+            );
+
+        } else {
+
+            dark.textContent = "🌙";
+
+            localStorage.setItem(
+                "theme",
+                "light"
+            );
+        }
+
+    });
+
+
+    if (
+        localStorage.getItem("theme") === "dark"
+    ) {
+
+        document.body.classList.add("dark");
+
+        dark.textContent = "☀️";
+    }
+
+</script>
+
+</body>
+</html>
